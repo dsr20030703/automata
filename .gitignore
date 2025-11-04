@@ -28,4 +28,5 @@ nosetests.xml
 
 # manim generated files
 media/
+tests/output/
 
